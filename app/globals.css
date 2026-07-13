@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+  
+  --color-gold-50: #FCFAF6;
+  --color-gold-100: #F5EFE0;
+  --color-gold-200: #EADEBE;
+  --color-gold-300: #DECB9D;
+  --color-gold-400: #D4B577; /* Luxury lighter gold */
+  --color-gold-500: #C5A059; /* Primary luxury prestige gold */
+  --color-gold-600: #A68444;
+  --color-gold-700: #886A31;
+  --color-gold-800: #695020;
+  --color-gold-900: #4B3813;
+  
+  --color-charcoal-50: #F5F2ED; /* Warm light beige text fallback */
+  --color-charcoal-100: #E7E4DF;
+  --color-charcoal-200: #CFCBC4;
+  --color-charcoal-300: #B3AFA9;
+  --color-charcoal-400: #8C8881;
+  --color-charcoal-500: #6E6A63;
+  --color-charcoal-600: #4F4C47;
+  --color-charcoal-700: #151515; /* Header backdrop bg */
+  --color-charcoal-800: #121212; /* Secondary card bg */
+  --color-charcoal-900: #0F0F0F; /* Primary luxury bg */
+  --color-charcoal-950: #0A0A0A; /* Deep footer / darkest bg */
+}
+
+@utility animate-pulse-gold {
+  animation: pulse-gold 2s infinite;
+}
+
+@utility animate-pulse-whatsapp {
+  animation: pulse-whatsapp 2s infinite;
+}
+
+@utility glassmorphism {
+  background: rgba(26, 26, 26, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@utility glassmorphism-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+@keyframes pulse-gold {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(197, 160, 69, 0.7);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(197, 160, 69, 0);
+  }
+}
+
+@keyframes pulse-whatsapp {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 12px rgba(34, 197, 94, 0);
+  }
+}
