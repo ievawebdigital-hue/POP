@@ -265,24 +265,29 @@ export default function HomeLandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center gap-4">
           
           {/* Logo Brand block */}
-          <a href="#" className="flex flex-col shrink-0">
-            <span className="font-serif text-lg sm:text-xl font-bold text-white tracking-widest flex items-center gap-2">
-              BURRAKH <span className="text-[#C5A059] font-sans text-xs border border-[#C5A059] px-1.5 rounded">POP</span>
-            </span>
-            <span className="text-[9px] uppercase tracking-[0.25em] text-stone-400 font-mono mt-0.5">Ceiling &amp; Decorative Experts</span>
+          <a href="#" className="flex items-center gap-2.5 sm:gap-3 shrink-0 group">
+            <Image 
+              src="/logo.png" 
+              alt="BURRAKH POP Logo" 
+              width={40} 
+              height={40} 
+              className="w-8 h-8 sm:w-10 sm:h-10 object-contain rounded-md"
+              priority
+            />
+            <div className="flex flex-col">
+              <span className="font-serif text-base sm:text-lg font-bold text-white tracking-widest flex items-center gap-1.5">
+                BURRAKH <span className="text-[#C5A059] font-sans text-[10px] border border-[#C5A059] px-1 rounded">POP</span>
+              </span>
+              <span className="text-[8.5px] uppercase tracking-[0.2em] text-stone-400 font-mono">Ceiling &amp; Decorative Experts</span>
+            </div>
           </a>
 
           {/* Desktop Nav links */}
-          <nav className="hidden lg:flex lg:gap-3.5 xl:gap-5 items-center text-[10.5px] xl:text-xs uppercase tracking-wide xl:tracking-wider text-stone-300 font-medium whitespace-nowrap shrink">
+          <nav className="hidden lg:flex lg:gap-5 xl:gap-7 items-center text-xs uppercase tracking-wider text-stone-300 font-medium whitespace-nowrap shrink">
+            <a href="#about" className="hover:text-[#C5A059] transition">About Us</a>
             <a href="#services" className="hover:text-[#C5A059] transition">Services</a>
             <a href="#why-choose-us" className="hover:text-[#C5A059] transition">Why Us</a>
             <a href="#gallery" className="hover:text-[#C5A059] transition">Gallery</a>
-            <a href="#before-after" className="hover:text-[#C5A059] transition">Before &amp; After</a>
-            <a href="#timeline" className="hover:text-[#C5A059] transition">Process</a>
-            <a href="#reviews" className="hover:text-[#C5A059] transition">Reviews</a>
-            <a href="#areas" className="hover:text-[#C5A059] transition">Service Areas</a>
-            <a href="#faq" className="hover:text-[#C5A059] transition">FAQ</a>
-            <a href="#location" className="hover:text-[#C5A059] transition">Location</a>
           </nav>
 
           {/* CTA Buttons in Header */}
@@ -328,15 +333,10 @@ export default function HomeLandingPage() {
             className="fixed top-[108px] inset-x-0 bg-charcoal-950 border-b border-white/5 z-30 p-6 flex flex-col gap-4 lg:hidden shadow-2xl font-mono text-stone-200"
           >
             <div className="grid grid-cols-2 gap-4 text-xs uppercase tracking-wider">
+              <a href="#about" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">About Us</a>
               <a href="#services" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Services</a>
               <a href="#why-choose-us" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Why Choose Us</a>
               <a href="#gallery" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Gallery</a>
-              <a href="#before-after" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Before &amp; After</a>
-              <a href="#timeline" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Process</a>
-              <a href="#reviews" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Reviews</a>
-              <a href="#areas" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Service Areas</a>
-              <a href="#faq" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">FAQ</a>
-              <a href="#location" onClick={() => setMobileMenuOpen(false)} className="py-2 hover:text-[#C5A059] border-b border-white/5">Location</a>
             </div>
             <div className="flex flex-col gap-2.5 pt-4 mt-2 border-t border-white/5">
               <div className="text-[10px] text-stone-400 text-center uppercase tracking-widest font-sans mb-1">Direct Contact info</div>
@@ -478,6 +478,110 @@ export default function HomeLandingPage() {
                 <span className="text-[10px] sm:text-xs font-semibold text-stone-200 tracking-wider uppercase">{badge}</span>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ABOUT US SECTION */}
+      <section id="about" className="py-20 px-4 max-w-7xl mx-auto scroll-mt-16 text-left">
+        <div className="bg-charcoal-900 border border-white/5 rounded-3xl p-6 sm:p-10 lg:p-14 relative overflow-hidden shadow-2xl">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(197,160,69,0.08),transparent_60%)] pointer-events-none"></div>
+          
+          <div className="grid lg:grid-cols-12 gap-10 items-center relative z-10">
+            {/* Left Column: Content */}
+            <div className="lg:col-span-7 space-y-6">
+              <div className="inline-flex items-center gap-2 text-[#C5A059] text-[10px] font-mono tracking-widest uppercase bg-white/5 border border-[#C5A059]/30 px-3 py-1 rounded">
+                <Sparkles size={12} />
+                <span>About BURRAKH POP</span>
+              </div>
+              
+              <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight">
+                Trusted POP &amp; False Ceiling Contractor in Dehradun, Uttarakhand
+              </h2>
+              
+              <p className="text-stone-300 text-sm sm:text-base leading-relaxed font-light">
+                <strong className="text-white font-semibold">BURRAKH POP &amp; Ceiling Works</strong> is a trusted POP and false ceiling contractor based in Dehradun, Uttarakhand, specializing in premium Cemented POP Designs, False Ceiling Work, PVC Wall &amp; Ceiling Panels, Decorative Ceiling Designs, Pillar Designs, Boundary Wall Plasterwork, and commercial ceiling projects.
+              </p>
+              
+              <p className="text-stone-300 text-sm sm:text-base leading-relaxed font-light">
+                We provide customized solutions for residential and commercial spaces, combining quality materials, skilled craftsmanship, modern designs, and professional execution. Our services include free site visits and transparent quotations, helping customers create stylish, durable, and beautifully finished interiors and exteriors.
+              </p>
+
+              {/* Highlight Cards Grid */}
+              <div className="grid sm:grid-cols-2 gap-4 pt-2">
+                <div className="bg-[#121212] border border-white/5 rounded-xl p-4 flex items-start gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-[#C5A059]/10 border border-[#C5A059]/20 flex items-center justify-center text-[#C5A059] shrink-0">
+                    <CheckCircle2 size={18} />
+                  </div>
+                  <div>
+                    <h4 className="text-white font-semibold text-xs">Customized Solutions</h4>
+                    <p className="text-stone-400 text-[11px] mt-0.5 font-light">Tailored for residential &amp; commercial interiors/exteriors.</p>
+                  </div>
+                </div>
+
+                <div className="bg-[#121212] border border-white/5 rounded-xl p-4 flex items-start gap-3">
+                  <div className="w-9 h-9 rounded-lg bg-[#C5A059]/10 border border-[#C5A059]/20 flex items-center justify-center text-[#C5A059] shrink-0">
+                    <CheckCircle2 size={18} />
+                  </div>
+                  <div>
+                    <h4 className="text-white font-semibold text-xs">Free Site Visits &amp; Quotes</h4>
+                    <p className="text-stone-400 text-[11px] mt-0.5 font-light">Transparent quotations with zero hidden costs.</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="pt-2 flex flex-wrap items-center gap-4">
+                <a 
+                  href={makeWhatsAppUrl("Hello BURRAKH POP, I read about your services on your website and would like to book a free site visit.")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-green-600 hover:bg-green-500 text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-xl flex items-center gap-2 transition shadow-lg shadow-green-900/30"
+                  id="about_whatsapp_btn"
+                >
+                  <MessageCircle size={16} />
+                  <span>Book Free Site Visit</span>
+                </a>
+                <a 
+                  href={`tel:${CONTRACTOR_NUMBER}`}
+                  className="bg-white/5 hover:bg-white/10 text-white font-medium text-xs sm:text-sm px-6 py-3 rounded-xl flex items-center gap-2 border border-white/10 hover:border-[#C5A059]/30 transition"
+                  id="about_call_btn"
+                >
+                  <Phone size={16} className="text-[#C5A059]" />
+                  <span>Call Contractor Meherban</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Right Column: Visual / Brand Badge Showcase */}
+            <div className="lg:col-span-5 flex flex-col items-center justify-center">
+              <div className="relative w-full max-w-md aspect-square rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-charcoal-800 group">
+                <Image 
+                  src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+                  alt="BURRAKH POP & Ceiling Works - Premium False Ceiling Craftsmen in Dehradun"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 400px"
+                  className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
+                
+                {/* Floating Brand Badge */}
+                <div className="absolute bottom-6 left-6 right-6 bg-[#0F0F0F]/90 backdrop-blur-md p-4 rounded-xl border border-white/10 flex items-center gap-3">
+                  <Image 
+                    src="/logo.png" 
+                    alt="BURRAKH POP Logo" 
+                    width={48} 
+                    height={48} 
+                    className="w-12 h-12 object-contain rounded-lg shrink-0"
+                  />
+                  <div>
+                    <h3 className="font-serif text-white font-bold text-sm tracking-wide">BURRAKH POP &amp; Ceiling Works</h3>
+                    <p className="text-[10px] text-[#C5A059] font-mono uppercase tracking-wider">Dehradun, Uttarakhand</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1179,9 +1283,18 @@ export default function HomeLandingPage() {
           
           {/* Col 1: Brand details */}
           <div className="space-y-4 text-left">
-            <h4 className="font-serif text-white font-bold text-lg tracking-widest flex items-center gap-1.5">
-              BURRAKH <span className="text-[#C5A059] font-sans text-xs border border-[#C5A059] px-1 rounded">POP</span>
-            </h4>
+            <div className="flex items-center gap-3">
+              <Image 
+                src="/logo.png" 
+                alt="BURRAKH POP Logo" 
+                width={44} 
+                height={44} 
+                className="w-11 h-11 object-contain rounded-md"
+              />
+              <h4 className="font-serif text-white font-bold text-lg tracking-widest flex items-center gap-1.5">
+                BURRAKH <span className="text-[#C5A059] font-sans text-xs border border-[#C5A059] px-1 rounded">POP</span>
+              </h4>
+            </div>
             <p className="text-stone-400 text-xs leading-relaxed font-light">
               Dehradun&apos;s luxury ceiling design and premium Plaster of Paris specialists. Leading home owners and commercial renovators trust us for sag-free, brilliant plaster aesthetics.
             </p>
@@ -1207,11 +1320,12 @@ export default function HomeLandingPage() {
           <div className="space-y-4 text-left">
             <h4 className="text-white text-xs uppercase tracking-widest font-mono font-semibold">Quick Navigation</h4>
             <ul className="space-y-2.5 text-xs">
+              <li><a href="#about" className="hover:text-[#C5A059] transition">About Us</a></li>
               <li><a href="#why-choose-us" className="hover:text-[#C5A059] transition">Why Choose Us</a></li>
               <li><a href="#gallery" className="hover:text-[#C5A059] transition">Portfolio Gallery</a></li>
               <li><a href="#before-after" className="hover:text-[#C5A059] transition">Transformation Slider</a></li>
               <li><a href="#timeline" className="hover:text-[#C5A059] transition">Process Steps</a></li>
-              <li><a href="#faq" className="hover:text-[#C5A059] transition">FFAQ Knowledge Base</a></li>
+              <li><a href="#faq" className="hover:text-[#C5A059] transition">FAQ Knowledge Base</a></li>
             </ul>
           </div>
 

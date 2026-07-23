@@ -37,6 +37,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
+  icons: {
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
+    apple: '/apple-icon.png',
+  },
   openGraph: {
     title: 'BURRAKH POP & Ceiling Works | Luxury Ceilings Dehradun',
     description: 'Transform your home or commercial space with premium Cemented POP, False Ceilings, and PVC wall panel designs in Dehradun. 100% Quality & Affordable pricing.',
@@ -147,8 +152,9 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
         />
-        {/* Favicon SVG or fallback */}
-        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👑</text></svg>" />
+        {/* Favicon */}
+        <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32 64x64" />
+        <link rel="apple-touch-icon" href="/apple-icon.png" />
       </head>
       <body className="bg-[#0F0F0F] text-[#F5F2ED] antialiased selection:bg-[#C5A059]/30 selection:text-white font-sans" suppressHydrationWarning>
         {children}
